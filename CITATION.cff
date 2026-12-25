@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "LOOT-Bets"
+type: software
+authors:
+  - family-names: Orabona
+    given-names: Francesco
+repository-code: "https://github.com/bremen79/LOOT-Bets"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Leave-One-Out Testing by Betting"
+  authors:
+    - family-names: Orabona
+      given-names: Francesco
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.40567"
+  url: "https://arxiv.org/abs/2612.40567"
